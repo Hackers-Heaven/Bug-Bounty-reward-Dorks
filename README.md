@@ -1,6 +1,5 @@
-Best Bug Bounty Dorks (Curated Collection)
-
-This list is carefully curated for bug bounty hunters and ethical hackers to discover bug bounty programs, responsible disclosure pages, security.txt files, and potential recon targets.
+ Best Bug Bounty Dorks – Hunting Reward & Disclosure Programs
+Discover reward-based bug bounty, responsible disclosure, and vulnerability reporting pages using powerful Google dorks. Curated by Hackers Heaven.
 
 --- Bug Bounty & Security Pages ---
 
