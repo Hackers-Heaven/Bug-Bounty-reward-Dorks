@@ -1,79 +1,49 @@
- Best Bug Bounty Dorks – Hunting Reward & Disclosure Programs
-Discover reward-based bug bounty, responsible disclosure, and vulnerability reporting pages using powerful Google dorks. Curated by Hackers Heaven.
+🕵️‍♂️ Best Bug Bounty Dorks – Find Security Programs & Rewards
 
---- Bug Bounty & Security Pages ---
+Welcome to the Bug Bounty Dorks collection by Hackers Heaven — your trusted source for ethical hacking and cybersecurity training.
 
-inurl:/bug bounty  
-inurl:/security  
-inurl:security.txt  
-inurl:security "reward"  
-inurl:/responsible disclosure  
-inurl:/responsible-disclosure/ reward  
-inurl:/responsible-disclosure/ swag  
-inurl:/responsible-disclosure/ bounty  
+This repository includes a powerful set of Google dork queries, specially curated to help bug bounty hunters, ethical hackers, penetration testers, and security researchers discover:
 
+• Bug bounty program pages  
+• Responsible disclosure and security policy URLs  
+• security.txt endpoints  
+• Vulnerability reporting portals  
+• Bounty and swag-based reward systems  
+• Recon dorks for private bug bounty programs
 
---- Responsible Disclosure & Bounty Programs ---
+What Are Google Dorks?
 
-"responsible disclosure swag"  
-"responsible disclosure hall of fame"  
-"responsible disclosure white hat"  
-site:*.gov.* "responsible disclosure"  
-site:responsibledisclosure.com  
-"submit vulnerability report"  
-inurl:'vulnerability-disclosure-policy' reward  
-"vulnerability reporting policy"  
-inurl:responsible-disclosure-policy  
-"If you believe you've found a security vulnerability"  
-"responsible disclosure" intext:"you may be eligible for monetary compensation"  
+Google Dorks are advanced search operators that help uncover hidden files, open directories, login portals, and public security disclosures using search engines like Google. This collection is specifically designed to help in bug bounty and ethical recon workflows.
 
+What You'll Find Here
 
---- Security Reports & Rewards ---
+• Dorks to locate bug bounty and security pages  
+• Queries for discovering responsible disclosure programs  
+• Search terms related to security rewards and bounty payouts  
+• Recon dorks to find lesser-known or private bug bounty programs  
+• Queries with currency indicators (€, $, ₹) for cash-reward programs  
+• Discovery of .well-known/security.txt files
 
-intext:"we take security very seriously"  
-intext:"responsible disclosure bounty"  
-intext:"security report reward"  
-site:support.*.* intext:"security report reward"  
-site:*.*.uk intext:"security report reward"  
-site:*.*.cn intext:"security report reward"  
+How To Use
 
+1. Open Google or your preferred search engine.  
+2. Copy any dork from the included bug-bounty-dorks.txt file.  
+3. Paste into the search bar and explore the listed domains.  
+4. Look for security or bug bounty program links.
 
---- Recon & Private Bug Bounty Programs ---
+Important: These queries are intended for educational and ethical research only. Never use them to target systems without permission.
 
-site:*.*.* inurl:bug inurl:bounty  
-site:help.*.* inurl:bounty  
-inurl:private bugbountyprogram  
-"cms" bug bounty  
+About Hackers Heaven
 
+Hackers Heaven is a professional IT training center that specializes in ethical hacking, bug bounty training, and cyber defense education. We empower students to become ethical hackers who help secure the digital world.
 
---- Well-known Security Files ---
+Disclaimer
 
-inurl:/.well-known/security ext:txt  
-inurl:/.well-known/security ext:txt intext:hackerone  
-inurl:/.well-known/security ext:txt -hackerone -bugcrowd -synack -openbugbounty  
+This project is created for educational and responsible security research only. Misuse of any content from this repository is strictly discouraged.
 
+Contact & Community
 
---- Bug Bounty with Currency Keywords ---
-
-inurl:"bug bounty" and intext:"€" and inurl:/security  
-inurl:"bug bounty" and intext:"$" and inurl:/security  
-inurl:"bug bounty" and intext:"INR" and inurl:/security  
-
-
---- High-Value Targets & Misc ---
-
-buy bitcoins "bug bounty"  
-"If you find a security issue" "reward"  
-
-
-
-
-
-Bug Bounty reward Dorks Collection by Hackers Heaven
-
-Get in Touch
-facebook: https://www.facebook.com/profile.php?id=61575358247912
-Email: mdeasinarafatjan@gmail.com  
-
-Happy hunting from Hackers Heaven — empowering ethical hackers worldwide!
-
+• Website: Coming Soon  
+• Facebook: https://www.facebook.com/profile.php?id=61575358247912
+• Email: mdeasinarafatjan@gmail.com
+Stay safe. Hack ethically. Happy hunting!
