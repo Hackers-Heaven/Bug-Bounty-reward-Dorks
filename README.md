@@ -42,7 +42,6 @@ Disclaimer
 This project is created for educational and responsible security research only. Misuse of any content from this repository is strictly discouraged.
 
 Contact & Community
-
 • Website: Coming Soon  
 • Facebook: https://www.facebook.com/profile.php?id=61575358247912
 • Email: mdeasinarafatjan@gmail.com
